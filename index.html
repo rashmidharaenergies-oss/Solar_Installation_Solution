@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rashmidhara Energies | West Bengal Solar Installation Team</title>
+  <meta name="description" content="Affordable PM-Surya Ghar (PMSG) rooftop solar and Commercial & Industrial (C&I) solar installation across West Bengal." />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            solar: {
+              blue: '#003B95',
+              darkBlue: '#00296B',
+              green: '#16A34A',
+              lightGreen: '#22C55E',
+              orange: '#F59E0B',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Clean custom range slider */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    input[type="range"]::-webkit-slider-runnable-track {
+      height: 8px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #003B95 0%, #16A34A 100%);
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      margin-top: -7px;
+      background-color: #ffffff;
+      border: 4px solid #F59E0B;
+      height: 22px;
+      width: 22px;
+      border-radius: 50%;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased overflow-x-hidden">
+
+  <!-- ==================== STICKY NAVIGATION BAR ==================== -->
+  <header class="sticky top-0 z-50 bg-white border-b border-slate-200 shadow-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo -->
+        <a href="#home" class="flex items-center focus:outline-none">
+          <img
+            src="1000083281.png"
+            alt="Rashmidhara Energies"
+            class="h-12 sm:h-14 w-auto object-contain"
+            onerror="this.onerror=null; this.src='https://placehold.co/240x64/ffffff/003B95?text=RASHMIDHARA+ENERGIES';"
+          />
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-700">
+          <a href="#services" class="hover:text-solar-blue transition-colors">Services</a>
+          <a href="#calculator" class="hover:text-solar-blue transition-colors">Subsidy Calculator</a>
+          <a href="#coverage" class="hover:text-solar-blue transition-colors">Service Areas</a>
+          <a href="#contact" class="hover:text-solar-blue transition-colors">Contact</a>
+        </nav>
+
+        <!-- Primary CTA -->
+        <div class="hidden sm:flex items-center">
+          <a href="#contact" class="px-5 py-2.5 rounded-xl text-sm font-bold text-white bg-solar-blue hover:bg-solar-darkBlue transition-colors shadow-sm">
+            Get Free Quote
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" aria-label="Open Menu" class="md:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100">
+          <i class="fa-solid fa-bars text-xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-5 space-y-2 shadow-lg">
+      <a href="#services" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Services</a>
+      <a href="#calculator" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Subsidy Calculator</a>
+      <a href="#coverage" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Service Areas</a>
+      <a href="#contact" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Contact</a>
+      <a href="#contact" class="mobile-link block text-center mt-2 py-3 rounded-xl text-sm font-bold text-white bg-solar-blue">
+        Get Free Quote
+      </a>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section id="home" class="bg-gradient-to-b from-white to-slate-50 pt-12 pb-16 sm:pt-16 sm:pb-24 border-b border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Left Content -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-solar-green text-xs sm:text-sm font-bold">
+            <i class="fa-solid fa-location-dot"></i> Serving All Districts of West Bengal
+          </span>
+
+          <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 leading-tight tracking-tight">
+            Affordable Rooftop &amp; Commercial
+            <span class="text-solar-blue">Solar Solutions</span> Across West Bengal
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            We are a dedicated solar installation team delivering high-efficiency <strong>PM-Surya Ghar Muft Bijli Yojana</strong> residential rooftop plants and <strong>Commercial &amp; Industrial (C&amp;I)</strong> solar systems at competitive low rates.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <a href="#calculator" class="w-full sm:w-auto px-7 py-3.5 rounded-xl font-bold text-white bg-solar-blue hover:bg-solar-darkBlue shadow-md transition-all flex items-center justify-center gap-2">
+              <i class="fa-solid fa-calculator text-amber-300"></i>
+              Calculate Subsidy &amp; Cost
+            </a>
+            <a href="#contact" class="w-full sm:w-auto px-7 py-3.5 rounded-xl font-bold text-slate-800 bg-white border border-slate-300 hover:border-solar-green hover:text-solar-green transition-all flex items-center justify-center gap-2">
+              <i class="fa-solid fa-calendar-check text-solar-green"></i>
+              Request Free Site Visit
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Stats & Highlights Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-lg space-y-5">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-slate-400">Why Rashmidhara Energies</p>
+                <h2 class="text-lg font-extrabold text-slate-900 mt-0.5">Direct Low-Rate Solar Team</h2>
+              </div>
+              <span class="w-11 h-11 rounded-2xl bg-amber-100 text-solar-orange flex items-center justify-center text-xl">
+                <i class="fa-solid fa-sun"></i>
+              </span>
+            </div>
+
+            <div class="space-y-4">
+              <div class="flex items-start gap-4 p-4 rounded-2xl bg-emerald-50/70 border border-emerald-100">
+                <div class="w-10 h-10 rounded-xl bg-solar-green text-white flex items-center justify-center flex-shrink-0 font-bold">
+                  ₹
+                </div>
+                <div>
+                  <h3 class="font-bold text-slate-900 text-sm sm:text-base">Up to ₹78,000 PM-Surya Ghar Subsidy</h3>
+                  <p class="text-xs text-slate-600 mt-0.5">Direct bank account subsidy assistance for 1 kW to 10 kW residential homes.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4 p-4 rounded-2xl bg-blue-50/70 border border-blue-100">
+                <div class="w-10 h-10 rounded-xl bg-solar-blue text-white flex items-center justify-center flex-shrink-0">
+                  <i class="fa-solid fa-bolt"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-slate-900 text-sm sm:text-base">WBSEDCL &amp; CESC Net-Metering Support</h3>
+                  <p class="text-xs text-slate-600 mt-0.5">Complete portal registration, bi-directional meter setup &amp; commissioning.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4 p-4 rounded-2xl bg-amber-50/70 border border-amber-100">
+                <div class="w-10 h-10 rounded-xl bg-solar-orange text-white flex items-center justify-center flex-shrink-0">
+                  <i class="fa-solid fa-tags"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-slate-900 text-sm sm:text-base">Low-Rate Turnkey Installation</h3>
+                  <p class="text-xs text-slate-600 mt-0.5">In-house engineering crew with Tier-1 DCR panels &amp; 25-year performance warranty.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SERVICES SECTION ==================== -->
+  <section id="services" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-wider text-solar-green">Our Services</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-2">
+          Complete Solar Installation Solutions
+        </h2>
+        <p class="text-slate-600 mt-3 text-sm sm:text-base">
+          Tailored solar power plants for homeowners, businesses, and industries across West Bengal at transparent, affordable rates.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Card 1: PM-Surya Ghar Residential Solar -->
+        <div class="rounded-3xl bg-slate-50 p-7 border border-slate-200 flex flex-col justify-between hover:shadow-md transition-shadow">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-amber-100 text-solar-orange flex items-center justify-center text-xl mb-5">
+              <i class="fa-solid fa-house-chimney"></i>
+            </div>
+            <h3 class="text-xl font-extrabold text-slate-900 mb-3">
+              PM-Surya Ghar Residential Solar
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              1 kW to 10 kW rooftop solar systems for individual houses and housing societies with full DBT government subsidy assistance and bi-directional net-metering.
+            </p>
+            <ul class="space-y-2 text-sm text-slate-700 mb-6">
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-solar-green"></i> ₹30k (1kW) / ₹60k (2kW) / ₹78k (3kW+) Subsidy</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-solar-green"></i> MNRE-approved DCR Solar Panels</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-solar-green"></i> WBSEDCL &amp; CESC Net-Metering</li>
+            </ul>
+          </div>
+          <a href="#calculator" onclick="setCalcMode('pmsg')" class="w-full py-3 rounded-xl bg-white border border-slate-300 hover:border-solar-blue text-solar-blue font-bold text-sm text-center transition-colors">
+            Calculate Home Subsidy &rarr;
+          </a>
+        </div>
+
+        <!-- Card 2: Commercial & Industrial (C&I) Solar -->
+        <div class="rounded-3xl bg-slate-50 p-7 border border-slate-200 flex flex-col justify-between hover:shadow-md transition-shadow">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-blue-100 text-solar-blue flex items-center justify-center text-xl mb-5">
+              <i class="fa-solid fa-industry"></i>
+            </div>
+            <h3 class="text-xl font-extrabold text-slate-900 mb-3">
+              Commercial &amp; Industrial (C&amp;I) Solar
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              High-yield rooftop and ground-mounted solar plants for factories, cold storages, rice mills, schools, hospitals, and commercial offices with fast ROI.
+            </p>
+            <ul class="space-y-2 text-sm text-slate-700 mb-6">
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-solar-blue"></i> 5 kW to 500+ kW Scalable Plants</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-solar-blue"></i> 40% Accelerated Depreciation Tax Benefit</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-solar-blue"></i> 2.5 to 3.5 Years Average Payback</li>
+            </ul>
+          </div>
+          <a href="#calculator" onclick="setCalcMode('cni')" class="w-full py-3 rounded-xl bg-white border border-slate-300 hover:border-solar-blue text-solar-blue font-bold text-sm text-center transition-colors">
+            Estimate C&amp;I Plant Cost &rarr;
+          </a>
+        </div>
+
+        <!-- Card 3: Low-Rate Turnkey EPC & Maintenance -->
+        <div class="rounded-3xl bg-slate-50 p-7 border border-slate-200 flex flex-col justify-between hover:shadow-md transition-shadow">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-solar-green flex items-center justify-center text-xl mb-5">
+              <i class="fa-solid fa-screwdriver-wrench"></i>
+            </div>
+            <h3 class="text-xl font-extrabold text-slate-900 mb-3">
+              Low-Rate Turnkey EPC &amp; Maintenance
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              Complete engineering design, hot-dip galvanized cyclone-resistant mounting structures, Tier-1 panels/inverters, safety earthing, and ongoing O&amp;M.
+            </p>
+            <ul class="space-y-2 text-sm text-slate-700 mb-6">
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-solar-green"></i> Wind-Resistant Galvanized Structure</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-solar-green"></i> Copper Earthing &amp; Lightning Arrestor</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-solar-green"></i> Dedicated After-Sales Service Support</li>
+            </ul>
+          </div>
+          <a href="#contact" class="w-full py-3 rounded-xl bg-white border border-slate-300 hover:border-solar-green text-solar-green font-bold text-sm text-center transition-colors">
+            Request EPC Quote &rarr;
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== INTERACTIVE SOLAR COST & SUBSIDY CALCULATOR ==================== -->
+  <section id="calculator" class="py-16 sm:py-24 bg-slate-50 border-t border-slate-200/70">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-solar-blue">Solar Savings Estimator</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-2">
+          West Bengal Solar Cost &amp; Subsidy Calculator
+        </h2>
+        <p class="text-slate-600 mt-3 text-sm sm:text-base">
+          Choose your category and system capacity to estimate installation cost, central subsidy, and monthly bill savings.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-md border border-slate-200 overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          <!-- Left Inputs -->
+          <div class="lg:col-span-7 p-6 sm:p-9 space-y-7">
+            <!-- Category Toggle -->
+            <div>
+              <label class="block text-sm font-bold text-slate-800 mb-3">1. Project Type</label>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <button type="button" id="tabPmsg" onclick="setCalcMode('pmsg')"
+                  class="p-3.5 rounded-2xl border-2 border-solar-blue bg-blue-50/60 text-left transition-all">
+                  <p class="font-bold text-sm text-solar-blue">PM-Surya Ghar (Residential)</p>
+                  <p class="text-xs text-slate-500 mt-0.5">1 kW – 10 kW • Govt. Subsidy</p>
+                </button>
+
+                <button type="button" id="tabCni" onclick="setCalcMode('cni')"
+                  class="p-3.5 rounded-2xl border-2 border-slate-200 bg-white hover:border-slate-300 text-left transition-all">
+                  <p class="font-bold text-sm text-slate-800">Commercial &amp; Industrial (C&amp;I)</p>
+                  <p class="text-xs text-slate-500 mt-0.5">5 kW – 100 kW • Low Bulk Rate</p>
+                </button>
+              </div>
+            </div>
+
+            <!-- Capacity Slider -->
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <label for="capacitySlider" class="text-sm font-bold text-slate-800">2. System Capacity (kW)</label>
+                <span class="px-3.5 py-1 rounded-xl bg-amber-100 text-amber-900 font-extrabold text-base">
+                  <span id="capacityValue">3</span> kW
+                </span>
+              </div>
+
+              <input id="capacitySlider" type="range" min="1" max="10" step="1" value="3" class="w-full my-3" />
+
+              <div class="flex justify-between text-xs font-semibold text-slate-400" id="rangeTicks">
+                <span>1 kW</span>
+                <span>3 kW</span>
+                <span>5 kW</span>
+                <span>8 kW</span>
+                <span>10 kW</span>
+              </div>
+            </div>
+
+            <!-- Quick Specs -->
+            <div class="grid grid-cols-2 gap-4 pt-2">
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/70">
+                <p class="text-xs text-slate-500 font-medium">Required Shadow-Free Area</p>
+                <p class="text-lg font-extrabold text-slate-900 mt-1"><span id="areaRequired">300</span> sq.ft.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/70">
+                <p class="text-xs text-slate-500 font-medium">Est. Monthly Generation</p>
+                <p class="text-lg font-extrabold text-solar-green mt-1">~<span id="unitsGenerated">375</span> Units</p>
+              </div>
+            </div>
+
+            <!-- C&I Tax Note (Shown only in C&I mode) -->
+            <div id="cniTaxNote" class="hidden p-3.5 rounded-2xl bg-blue-50 border border-blue-100 text-xs text-slate-700">
+              <i class="fa-solid fa-circle-info text-solar-blue mr-1.5"></i>
+              <strong>Commercial Benefit:</strong> Direct DBT subsidy applies to residential rooftops; C&amp;I businesses qualify for <strong>40% Accelerated Depreciation</strong> tax savings.
+            </div>
+          </div>
+
+          <!-- Right Summary Box -->
+          <div class="lg:col-span-5 bg-solar-darkBlue text-white p-6 sm:p-9 flex flex-col justify-between">
+            <div class="space-y-4">
+              <p class="text-xs font-bold uppercase tracking-wider text-amber-300">Estimated Cost Breakdown</p>
+
+              <div class="flex justify-between items-center text-sm pt-2">
+                <span class="text-blue-100">Estimated System Cost</span>
+                <span class="font-bold text-base" id="estSystemCost">₹1,72,500</span>
+              </div>
+
+              <div class="flex justify-between items-center text-sm text-emerald-300" id="estSubsidyRow">
+                <span>Central Govt. Subsidy</span>
+                <span class="font-bold text-base" id="estSubsidy">- ₹78,000</span>
+              </div>
+
+              <div class="pt-4 border-t border-white/15 flex justify-between items-baseline">
+                <span class="text-sm font-semibold text-blue-100">Net Effective Cost</span>
+                <span class="text-3xl font-extrabold text-amber-300" id="estNetCost">₹94,500</span>
+              </div>
+
+              <div class="mt-4 p-4 rounded-2xl bg-white/10 space-y-1">
+                <p class="text-xs text-blue-200">Estimated Monthly Bill Savings</p>
+                <p class="text-2xl font-extrabold text-emerald-300" id="estMonthlySavings">₹2,850 / month</p>
+              </div>
+            </div>
+
+            <button type="button" onclick="bookCalculatedSystem()"
+              class="mt-8 w-full py-3.5 px-5 rounded-xl font-bold text-slate-900 bg-amber-400 hover:bg-amber-300 transition-colors text-sm shadow-md">
+              Book This System / Get Exact Quote &rarr;
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== WEST BENGAL COVERAGE & WHY CHOOSE US ==================== -->
+  <section id="coverage" class="py-16 sm:py-24 bg-white border-t border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Why Choose Us -->
+        <div class="lg:col-span-5 space-y-5">
+          <span class="text-xs font-bold uppercase tracking-wider text-solar-green">Why Choose Us</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">
+            Best Quality Components Without Middleman Markup
+          </h2>
+          <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+            Because we execute installations with our own trained technical team across West Bengal, you get genuine Tier-1 solar panels, branded inverters, and heavy-duty galvanized structures at honest, budget-friendly rates.
+          </p>
+          <div class="space-y-3 pt-2 text-sm font-semibold text-slate-800">
+            <div class="flex items-center gap-3">
+              <span class="w-8 h-8 rounded-lg bg-emerald-100 text-solar-green flex items-center justify-center"><i class="fa-solid fa-check"></i></span>
+              <span>Transparent Per-kW Pricing with Zero Hidden Charges</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-8 h-8 rounded-lg bg-blue-100 text-solar-blue flex items-center justify-center"><i class="fa-solid fa-check"></i></span>
+              <span>Complete PM-Surya Ghar Portal &amp; Net-Metering Handling</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-8 h-8 rounded-lg bg-amber-100 text-solar-orange flex items-center justify-center"><i class="fa-solid fa-check"></i></span>
+              <span>Fast Installation &amp; Reliable Local Support Team</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- District Coverage Badges -->
+        <div class="lg:col-span-7 bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200">
+          <h3 class="text-lg font-extrabold text-slate-900 mb-2">
+            <i class="fa-solid fa-map-location-dot text-solar-blue mr-2"></i>
+            Service Coverage Across West Bengal
+          </h3>
+          <p class="text-xs sm:text-sm text-slate-600 mb-5">
+            We undertake residential rooftop and commercial solar installations across South &amp; North Bengal:
+          </p>
+
+          <div class="flex flex-wrap gap-2.5">
+            <span class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-semibold text-slate-700">Kolkata</span>
+            <span class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-semibold text-slate-700">Hooghly</span>
+            <span class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-semibold text-slate-700">Howrah</span>
+            <span class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-semibold text-slate-700">North 24 Parganas</span>
+            <span class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-semibold text-slate-700">South 24 Parganas</span>
+            <span class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-semibold text-slate-700">Purba Bardhaman</span>
+            <span class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-semibold text-slate-700">Paschim Bardhaman</span>
+            <span class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-semibold text-slate-700">Durgapur &amp; Asansol</span>
+            <span class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-semibold text-slate-700">Nadia</span>
+            <span class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-semibold text-slate-700">Murshidabad</span>
+            <span class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-semibold text-slate-700">Purba &amp; Paschim Medinipur</span>
+            <span class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-semibold text-slate-700">Bankura &amp; Birbhum</span>
+            <span class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-semibold text-slate-700">Malda &amp; Siliguri</span>
+            <span class="px-3.5 py-2 rounded-xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm font-bold text-solar-green">+ All Other WB Districts</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT & FREE QUOTE FORM ==================== -->
+  <section id="contact" class="py-16 sm:py-24 bg-slate-50 border-t border-slate-200/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-3xl shadow-md border border-slate-200 overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          <!-- Left Contact Details -->
+          <div class="lg:col-span-5 bg-solar-blue text-white p-8 sm:p-10 flex flex-col justify-between">
+            <div class="space-y-5">
+              <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-amber-300 text-xs font-bold">
+                Free Site Inspection &amp; Quote
+              </span>
+              <h2 class="text-2xl sm:text-3xl font-extrabold leading-snug">
+                Get Your Low-Rate Solar Proposal Today
+              </h2>
+              <p class="text-sm text-blue-100 leading-relaxed">
+                Share your roof details or electricity requirement. Our engineering team will call you with the lowest turnkey quotation and subsidy guidance.
+              </p>
+
+              <div class="space-y-4 pt-4 text-sm">
+                <div class="flex items-center gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-amber-300">
+                    <i class="fa-solid fa-phone"></i>
+                  </div>
+                  <div>
+                    <p class="text-xs text-blue-200">Call / WhatsApp</p>
+                    <p class="font-bold">+91 8420469446</p>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-emerald-300">
+                    <i class="fa-brands fa-whatsapp"></i>
+                  </div>
+                  <div>
+                    <p class="text-xs text-blue-200">WhatsApp</p>
+                    <p class="font-bold">+91 9432185192</p>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-emerald-300">
+                    <i class="fa-solid fa-envelope"></i>
+                  </div>
+                  <div>
+                    <p class="text-xs text-blue-200">Email Us</p>
+                    <p class="font-bold">rashmidhara.energies@gmail.com</p>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-sky-300">
+                    <i class="fa-solid fa-location-dot"></i>
+                  </div>
+                  <div>
+                    <p class="text-xs text-blue-200">Address</p>
+                    <p class="font-bold">Kolkata, West Bengal, India</p>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-sky-300">
+                    <i class="fa-solid fa-clock"></i>
+                  </div>
+                  <div>
+                    <p class="text-xs text-blue-200">West Bengal Service Hours</p>
+                    <p class="font-bold">Mon – Sat: 9:30 AM – 7:30 PM</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-8 mt-8 border-t border-white/15 text-xs text-blue-200">
+              Rashmidhara Energies • Residential PMSG &amp; C&amp;I Solar Experts
+            </div>
+          </div>
+
+          <!-- Right Quote Request Form -->
+          <div class="lg:col-span-7 p-8 sm:p-10">
+            <form id="quoteForm" class="space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="custName" class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Full Name *</label>
+                  <input type="text" id="custName" required placeholder="Enter your name"
+                    class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-solar-blue" />
+                </div>
+
+                <div>
+                  <label for="custPhone" class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Phone / WhatsApp *</label>
+                  <input type="tel" id="custPhone" required placeholder="e.g., 98300 XXXXX"
+                    class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-solar-blue" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="custDistrict" class="block text-xs font-bold uppercase text-slate-600 mb-1.5">District / City *</label>
+                  <input type="text" id="custDistrict" required placeholder="e.g., Hooghly, Kolkata, Durgapur"
+                    class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-solar-blue" />
+                </div>
+
+                <div>
+                  <label for="custCategory" class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Project Type *</label>
+                  <select id="custCategory" required
+                    class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:border-solar-blue">
+                    <option value="PM-Surya Ghar (Residential)">PM-Surya Ghar (Residential)</option>
+                    <option value="Commercial & Industrial (C&I)">Commercial &amp; Industrial (C&amp;I)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="custCapacity" class="block text-xs font-bold uppercase text-slate-600 mb-1.5">System Size (kW)</label>
+                <input type="text" id="custCapacity" value="3 kW" placeholder="e.g., 3 kW, 5 kW, 50 kW"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-solar-blue" />
+              </div>
+
+              <button type="submit"
+                class="w-full py-3.5 px-6 rounded-xl font-bold text-white bg-solar-green hover:bg-emerald-700 transition-colors shadow-sm text-sm sm:text-base">
+                Submit Quote Request
+              </button>
+            </form>
+
+            <!-- Confirmation Box -->
+            <div id="quoteConfirmation" class="hidden p-6 rounded-2xl bg-emerald-50 border border-emerald-200 text-slate-800 space-y-3">
+              <div class="flex items-center gap-3">
+                <span class="w-10 h-10 rounded-full bg-solar-green text-white flex items-center justify-center">
+                  <i class="fa-solid fa-check"></i>
+                </span>
+                <div>
+                  <h3 class="font-bold text-base text-slate-900">Quote Request Received!</h3>
+                  <p class="text-xs sm:text-sm text-slate-600" id="quoteSummaryText">
+                    Our West Bengal solar team will contact you shortly.
+                  </p>
+                </div>
+              </div>
+              <button type="button" onclick="resetForm()" class="px-4 py-2 rounded-xl bg-white border border-slate-300 text-xs font-bold text-slate-700 hover:bg-slate-50">
+                Send Another Inquiry
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-slate-900 text-slate-300 pt-12 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-slate-800">
+        <!-- Logo -->
+        <div class="space-y-3">
+          <div class="inline-block bg-white px-4 py-2.5 rounded-2xl shadow-sm">
+            <img
+              src="1000083281.png"
+              alt="Rashmidhara Energies"
+              class="h-11 w-auto object-contain"
+              onerror="this.onerror=null; this.src='https://placehold.co/240x64/ffffff/003B95?text=RASHMIDHARA+ENERGIES';"
+            />
+          </div>
+          <p class="text-xs sm:text-sm text-slate-400 max-w-md">
+            Affordable PM-Surya Ghar residential and Commercial &amp; Industrial solar installation team serving all districts of West Bengal.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="flex flex-wrap gap-6 text-sm font-semibold">
+          <a href="#home" class="hover:text-white transition-colors">Home</a>
+          <a href="#services" class="hover:text-white transition-colors">Services</a>
+          <a href="#calculator" class="hover:text-white transition-colors">Subsidy Calculator</a>
+          <a href="#coverage" class="hover:text-white transition-colors">Service Areas</a>
+          <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-2">
+        <p>&copy; <span id="yearNow"></span> Rashmidhara Energies. All rights reserved.</p>
+        <p>West Bengal, India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== INTERACTIVE JAVASCRIPT ==================== -->
+  <script>
+    document.getElementById('yearNow').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Solar Cost & Subsidy Calculator
+    let calcMode = 'pmsg';
+
+    const capacitySlider = document.getElementById('capacitySlider');
+    const capacityValue = document.getElementById('capacityValue');
+    const rangeTicks = document.getElementById('rangeTicks');
+    const tabPmsg = document.getElementById('tabPmsg');
+    const tabCni = document.getElementById('tabCni');
+    const cniTaxNote = document.getElementById('cniTaxNote');
+
+    const areaRequired = document.getElementById('areaRequired');
+    const unitsGenerated = document.getElementById('unitsGenerated');
+    const estSystemCost = document.getElementById('estSystemCost');
+    const estSubsidyRow = document.getElementById('estSubsidyRow');
+    const estSubsidy = document.getElementById('estSubsidy');
+    const estNetCost = document.getElementById('estNetCost');
+    const estMonthlySavings = document.getElementById('estMonthlySavings');
+
+    function formatCurrency(amount) {
+      return '₹' + Math.round(amount).toLocaleString('en-IN');
+    }
+
+    function updateCalculator() {
+      const kw = parseInt(capacitySlider.value, 10);
+      capacityValue.textContent = kw;
+
+      let costPerKw = 0;
+      let subsidy = 0;
+      let unitRate = 7.6;
+
+      if (calcMode === 'pmsg') {
+        if (kw === 1) costPerKw = 64000;
+        else if (kw === 2) costPerKw = 60000;
+        else if (kw <= 5) costPerKw = 57500;
+        else costPerKw = 55000;
+
+        if (kw === 1) subsidy = 30000;
+        else if (kw === 2) subsidy = 60000;
+        else subsidy = 78000;
+
+        estSubsidyRow.classList.remove('hidden');
+        estSubsidy.textContent = '- ' + formatCurrency(subsidy);
+        cniTaxNote.classList.add('hidden');
+        unitRate = 7.6;
+      } else {
+        if (kw <= 15) costPerKw = 51000;
+        else if (kw <= 40) costPerKw = 48000;
+        else costPerKw = 45000;
+
+        subsidy = 0;
+        estSubsidyRow.classList.add('hidden');
+        cniTaxNote.classList.remove('hidden');
+        unitRate = 8.4;
+      }
+
+      const grossCost = kw * costPerKw;
+      const netCost = Math.max(0, grossCost - subsidy);
+      const monthlyUnits = Math.round(kw * 125);
+      const monthlySavings = Math.round(monthlyUnits * unitRate);
+
+      areaRequired.textContent = (kw * 100).toLocaleString('en-IN');
+      unitsGenerated.textContent = monthlyUnits.toLocaleString('en-IN');
+      estSystemCost.textContent = formatCurrency(grossCost);
+      estNetCost.textContent = formatCurrency(netCost);
+      estMonthlySavings.textContent = formatCurrency(monthlySavings) + ' / month';
+    }
+
+    function setCalcMode(mode) {
+      calcMode = mode;
+      if (mode === 'pmsg') {
+        tabPmsg.className = 'p-3.5 rounded-2xl border-2 border-solar-blue bg-blue-50/60 text-left transition-all';
+        tabPmsg.querySelector('p').className = 'font-bold text-sm text-solar-blue';
+        tabCni.className = 'p-3.5 rounded-2xl border-2 border-slate-200 bg-white hover:border-slate-300 text-left transition-all';
+        tabCni.querySelector('p').className = 'font-bold text-sm text-slate-800';
+
+        capacitySlider.min = 1;
+        capacitySlider.max = 10;
+        capacitySlider.step = 1;
+        capacitySlider.value = 3;
+        rangeTicks.innerHTML = '<span>1 kW</span><span>3 kW</span><span>5 kW</span><span>8 kW</span><span>10 kW</span>';
+      } else {
+        tabCni.className = 'p-3.5 rounded-2xl border-2 border-solar-green bg-emerald-50/60 text-left transition-all';
+        tabCni.querySelector('p').className = 'font-bold text-sm text-solar-green';
+        tabPmsg.className = 'p-3.5 rounded-2xl border-2 border-slate-200 bg-white hover:border-slate-300 text-left transition-all';
+        tabPmsg.querySelector('p').className = 'font-bold text-sm text-slate-800';
+
+        capacitySlider.min = 5;
+        capacitySlider.max = 100;
+        capacitySlider.step = 5;
+        capacitySlider.value = 25;
+        rangeTicks.innerHTML = '<span>5 kW</span><span>25 kW</span><span>50 kW</span><span>75 kW</span><span>100 kW</span>';
+      }
+      updateCalculator();
+    }
+
+    capacitySlider.addEventListener('input', updateCalculator);
+
+    function bookCalculatedSystem() {
+      const kw = capacitySlider.value;
+      document.getElementById('custCategory').value =
+        calcMode === 'pmsg' ? 'PM-Surya Ghar (Residential)' : 'Commercial & Industrial (C&I)';
+      document.getElementById('custCapacity').value = kw + ' kW';
+      document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+      setTimeout(() => document.getElementById('custName').focus(), 500);
+    }
+
+    // Quote Form Handling
+    const quoteForm = document.getElementById('quoteForm');
+    const quoteConfirmation = document.getElementById('quoteConfirmation');
+    const quoteSummaryText = document.getElementById('quoteSummaryText');
+
+    quoteForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('custName').value.trim();
+      const district = document.getElementById('custDistrict').value.trim();
+      const category = document.getElementById('custCategory').value;
+      const capacity = document.getElementById('custCapacity').value.trim() || 'Custom';
+
+      quoteSummaryText.textContent = `Thank you, ${name}! We have received your inquiry for a ${capacity} ${category} system in ${district}. Our team will call you shortly.`;
+      quoteForm.classList.add('hidden');
+      quoteConfirmation.classList.remove('hidden');
+    });
+
+    function resetForm() {
+      quoteForm.reset();
+      quoteConfirmation.classList.add('hidden');
+      quoteForm.classList.remove('hidden');
+    }
+
+    updateCalculator();
+  </script>
+</body>
+</html>
